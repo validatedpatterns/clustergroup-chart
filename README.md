@@ -1,6 +1,6 @@
 # clustergroup
 
-![Version: 0.9.61](https://img.shields.io/badge/Version-0.9.61-informational?style=flat-square)
+![Version: 0.9.62](https://img.shields.io/badge/Version-0.9.62-informational?style=flat-square)
 
 A Helm chart to create per-clustergroup ArgoCD applications and any required namespaces or subscriptions.
 
