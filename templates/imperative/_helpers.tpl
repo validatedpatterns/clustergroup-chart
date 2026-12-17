@@ -16,7 +16,8 @@
   - 'sh'
   - '-c'
   - >-
-    cat /var/run/kube-root-ca/ca.crt /var/run/trusted-ca/ca-bundle.crt /var/run/trusted-hub/hub-kube-root-ca.crt > /tmp/ca-bundles/ca-bundle.crt || true;
+    cat /var/run/kube-root-ca/ca.crt /var/run/trusted-ca/ca-bundle.crt > /tmp/ca-bundles/ca-bundle.crt || true;
+    if [ -f /var/run/trusted-hub/hub-kube-root-ca.crt ]; then cat /var/run/trusted-hub/hub-kube-root-ca.crt >> /tmp/ca-bundles/ca-bundle.crt; fi;
     ls -l /tmp/ca-bundles/
   volumeMounts:
   - mountPath: /var/run/kube-root-ca
